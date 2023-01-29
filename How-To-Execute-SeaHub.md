@@ -10,7 +10,7 @@ Step 1:
 
 Step 2:
 - Copy this: loadstring(game:HttpGet("https://raw.githubusercontent.com/ZEP1982/sea-hub/main/scripts"))()
-- Paste it to the script's textbox
+- Paste it to the executor's textbox
 
 Step 3:
 - Execute the module.

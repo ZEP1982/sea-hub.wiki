@@ -1,1 +1,1 @@
-**SH PMEX, PMEX, PMMOD & PMMOD Logo are trademark of 2023, PracticeMedicine. SeaHub are trademark of 2023, ZEP1982**
+**SH PMEX, PMEX, PMMOD, PMMOD, SeaHub & SeaHub Logo are trademark of 2023, PenCollective**

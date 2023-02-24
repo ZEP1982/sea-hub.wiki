@@ -9,7 +9,7 @@ Step 1:
 - Attach the Exploit API module to Roblox.
 
 Step 2:
-- Copy this: `loadstring(game:HttpGet("https://raw.githubusercontent.com/ZEP1982/sea-hub/main/scripts"))()`
+- Copy this: `loadstring(game:HttpGet("https://raw.githubusercontent.com/ZEP1982/sea-hub/main/launcher_main/main.lua"))()`
 - Paste it to the executor's textbox
 
 Step 3:
